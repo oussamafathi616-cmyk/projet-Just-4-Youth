@@ -1,0 +1,379 @@
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 40px;
+}
+.header img 
+{
+    width : 50px;
+    border-radius : 50%;
+    margin-left : 50px;
+}
+.header h3
+{
+    margin-left : 30px;
+    font-weight: 900;
+    color :#1F7A63;
+}
+.header #n4{
+    font-weight: 900;
+    color :#FFA500;
+}
+.header .nav ul 
+{
+    list-style-type : none;
+    display : flex;
+    margin : 0px;
+    padding : 0px;
+    gap : 30px;
+}
+.header .nav ul li a+
+{
+    text-decoration : none;
+    font-weight: 900;
+    color :  #1F7A63;
+    transition : transform 2s;
+}
+.header .nav ul li a:hover{
+    color : white;
+    background-color : #FFA500;
+    transform : scale(1.5,1.5);
+}
+.main {
+    background-image: url("img1.png");
+    background-size: cover;
+    background-position: center;
+}
+.main #top {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+}
+#s1, #s2, #s3, #contact {
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+.main #top #s1 
+{
+    margin-top : 60px;
+    margin-left : 20px;
+    width : 30%;
+}
+#s1, #s2, #s3, #contact {
+    background-color: white;
+    border-radius: 10px;
+    padding: 20px;
+}
+.main #top #s1 div h2 #islamique
+{
+    color : #1F7A63;
+    font-weight: bolder;
+}
+.main #top #s1 div h2 #jeunes
+{
+    color : #1F7A63;
+    font-weight: bolder;
+}
+.main #top #s1 input[value = "Nos Activités"]{
+    background-color: #FFA500;
+    border : none;
+    border-radius : 20px;
+    padding : 10px;
+    transition : transform 2s;
+}
+.main #top #s1 input[value = "Nos Activités"]:hover{
+    transform : scaleY(1.5);
+}
+.main #top #s1 input[value = "Nous Contacter"]{
+    color : white;
+    background-color: #1F7A63;
+    margin-left : 30px;
+    border : none; 
+    border-radius: 20px;
+    padding : 10px;
+    transition : transform 2s;
+}
+.main #top #s1 input[value = "Nous Contacter"]:hover{
+    transform : scaleY(1.5);
+}
+.main #top #s2 
+{
+    margin-top : 60px; 
+    width : 40%;
+}
+.main #top #s2 h2 
+{
+    color : #1F7A63;
+    font-weight: bolder;
+    text-align : center;
+}
+.main #top #s2 p 
+{
+    font-weight: bolder;
+    text-align : center;
+}
+#s2 {
+    text-align: center;
+}
+#s2 button {
+    border-radius: 10px;
+    border: none;
+    background-color: rgb(240, 230, 230);
+    padding: 12px 18px;
+    font-weight: bolder;
+    margin: 8px;
+}
+#s2 span {
+    color: #FFA500;
+    font-size: 24px;
+}
+.main #top #s3{
+    margin-top : 60px;
+    width : 30%;
+}
+.main #top #s3 #missions{
+    text-align : center;
+    color : #1F7A63;
+    font-weight: bolder;
+}
+.main #top #s3 > p{
+    font-weight: bolder;
+    text-align : center;
+}
+.bottom-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    width: 100%;
+}
+#contact, #activities, #events {
+    background-color: white;
+    border-radius: 10px;
+    padding: 20px;
+    width: 30%;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+#contact h2, #activities h2, #events h2 {
+    color: #1F7A63;
+    font-weight: bolder;
+    text-align: center;
+}
+.card {
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+.card img {
+    width: 100%;
+    height: auto;
+}
+
+.card-body h5 {
+    color: #1F7A63;
+    font-weight: bolder;
+}
+
+.card-body p {
+    font-weight: bolder;
+}
+.footer {
+    background-image: url("img5.png");
+    background-size: cover;
+    background-position: center;
+    color: white;
+    padding: 40px 20px 20px 20px;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    text-align: center;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.footer-left h3, .footer-left p {
+    color: white;
+    font-weight: bolder;
+}
+
+.footer-left #n4-footer {
+    color: #FFA500;
+}
+
+.footer-center, .footer-right {
+    color: white;
+    text-align: left;
+}
+
+.footer-center h4, .footer-right h4 {
+    color: #FFA500;
+    margin-bottom: 10px;
+}
+
+.footer-right a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    margin-bottom: 5px;
+}
+
+.footer-right a:hover {
+    color: #FFA500;
+}
+
+.footer-bottom {
+    margin-top: 30px;
+    font-size: 14px;
+    color: #ddd;
+}
+@media (max-width: 992px) {
+    .header {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+    .header img {
+        width: 80px;
+        margin: 10px;
+    }
+    .header h3 {
+        font-size: 24px;
+        font-weight: bolder;
+    }
+    .header .nav {
+        margin-top: 15px;
+    }
+    .header .nav ul {
+        flex-direction: column;
+        gap: 15px;
+    }
+    .header .nav ul li a {
+        font-size: 16px;
+        font-weight: bolder;
+    }
+    .main #top {
+        flex-direction: column;
+        align-items: center;
+    }
+    .main #top #s1 {
+        width: 90%;
+        margin-left: 0;
+        margin-top: 20px;
+        text-align: center;
+    }
+    .main #top #s1 div {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .main #top #s1 div h2,
+    .main #top #s1 div h3 {
+        font-size: 20px;
+        line-height: 1.3;
+        font-weight: bolder;
+    }
+    .main #top #s1 input {
+        padding: 10px;
+        border-radius: 20px;
+        font-weight: bolder;
+    }
+    .main #top #s2 {
+        width: 90%;
+        margin-left: 0;
+        margin-top: 30px;
+        text-align: center;
+    }
+    .main #top #s2 h2,
+    .main #top #s2 p,
+    .main #top #s2 button {
+        font-weight: bolder;
+        text-align: center;
+    }
+    .main #top #s2 button {
+        width: 45%;
+        margin: 10px;
+    }
+    .main #top #s2 > div {
+        width: 100%;
+        text-align: center;
+        margin-top: 20px;
+    }
+    .main #top #s2 > div h2,
+    .main #top #s2 > div p {
+        font-weight: bolder;
+    }
+    .main #top #s3 {
+        width: 90%;
+        margin-top: 30px;
+        text-align: center;
+    }
+    .main #top #s3 #missions,
+    .main #top #s3 > p {
+        text-align: center;
+        font-weight: bolder;
+    }
+    .main #top #s3 img {
+        width: 100%;
+        height: auto;
+    }
+    .main #bottom {
+        flex-direction: column;
+        align-items: center;
+    }
+    .main #bottom #contact {
+        width: 90%;
+        margin-top: 30px;
+    }
+    .main #bottom #contact .col-md-6,
+    .main #bottom #contact .col-12 {
+        width: 100%;
+        margin-bottom: 15px;
+    }
+    .main #bottom #contact input,
+    .main #bottom #contact textarea,
+    .main #bottom #contact .btn-orange {
+        width: 100%;
+    }
+    .main #bottom #contact .btn-orange{
+        background-color: #FFA500;
+    }
+    #contact, #activities, #events {
+        width: 90%;
+        margin-top: 20px;
+    }
+}
+@media (max-width: 576px) {
+    .header img {
+        width: 60px;
+    }
+    .header h3 {
+        font-size: 20px;
+    }
+    .header .nav ul li a {
+        font-size: 14px;
+    }
+    .main #top #s1 div h2 {
+        font-size: 16px;
+    }
+    .main #top #s1 div h3 {
+        font-size: 14px;
+    }
+    .main #top #s2 h2,
+    .main #top #s3 #missions {
+        font-size: 16px;
+    }
+    .main #top #s2 button {
+        width : 100%;
+        margin: 10px 0;
+    }
+     .footer-content {
+        flex-direction: column;
+        text-align: center;
+    }
+    .footer-center, .footer-right {
+        text-align: center;
+    }
+}
